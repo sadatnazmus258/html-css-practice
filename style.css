@@ -1,0 +1,57 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    
+}
+
+.wrapper {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    color: white;
+
+    /* নতুন যোগ করো: */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+body{
+      height: 100vh;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      align-items:center;
+      justify-content: center;
+}
+
+
+
+
+div input{ 
+    padding: 10px;
+    border-radius:20px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    margin: 5px;
+    width: 100%; /* অথবা 80% */
+}
+
+
+
+form{
+    display: none;
+}
